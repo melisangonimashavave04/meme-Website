@@ -1,0 +1,258 @@
+/* styles.css - WEARABLE BIOSENSORS */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+* { box-sizing: border-box; }
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    color: #1b2b3a;
+    background: #f5f8fb;
+    line-height: 1.55;
+}
+
+/* ===== WATERMARK - inserted here ===== */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url('mc3.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 600px auto;
+    opacity: 0.10;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 28px;
+    background: linear-gradient(90deg,#003366,#005f99);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo { font-weight: 700; font-size: 18px; }
+.nav-links { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; }
+.nav-links a { color: white; text-decoration: none; padding: 8px 12px; border-radius: 6px; transition: background 0.25s, transform 0.15s; }
+.nav-links a:hover { background: rgba(255,255,255,0.08); transform: translateY(-2px); }
+
+.hero { display: grid; grid-template-columns: 1fr 420px; gap: 24px; align-items: center; padding: 48px; }
+.hero .left { max-width: 760px; }
+.hero h1 { margin: 0 0 12px 0; font-size: 36px; color: #012a4a; }
+.hero p { margin: 0 0 18px 0; color: #234e70; }
+.hero img { width: 100%; border-radius: 10px; box-shadow: 0 8px 24px rgba(2,40,80,0.08); }
+
+.container { max-width: 1100px; margin: 30px auto; padding: 0 18px; }
+.card-grid { display: flex; gap: 18px; flex-wrap: wrap; }
+.card { background: white; border-radius: 10px; padding: 18px; flex: 1 1 300px; box-shadow: 0 6px 18px rgba(10,30,60,0.06); }
+.card h3 { margin-top: 0; }
+.section-title { color: #023e6b; margin-bottom: 14px; }
+
+.content { background: white; padding: 22px; border-radius: 10px; box-shadow: 0 6px 20px rgba(2,40,80,0.04); margin-bottom: 24px; }
+
+.footer { text-align: center; padding: 20px; margin-top: 40px; background: #012a4a; color: #fff; }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+
+.info-table { width: 100%; border-collapse: collapse; }
+.info-table th, .info-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eef6fb; }
+.info-table th { width: 240px; color: #0b4a6f; }
+
+@media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; padding: 28px; }
+    .nav-links { display: none; }
+}
+
+/* ===== DARK MODE STYLES - Add to existing styles.css ===== */
+
+/* Dark mode class for body */
+.dark-mode {
+    background-color: #121212 !important;
+    color: #f0f0f0 !important;
+}
+
+/* Navbar in dark mode */
+.dark-mode .navbar {
+    background: linear-gradient(90deg, #1a1a2e, #16213e) !important;
+}
+
+/* Content cards in dark mode */
+.dark-mode .content,
+.dark-mode .card {
+    background-color: #1e1e1e !important;
+    color: #f0f0f0 !important;
+    border: 1px solid #333 !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3) !important;
+}
+
+/* Section titles in dark mode */
+.dark-mode .section-title {
+    color: #bb86fc !important; /* Purple color for dark mode */
+}
+
+/* Hero section in dark mode */
+.dark-mode .hero h1 {
+    color: #bb86fc !important;
+}
+
+.dark-mode .hero p {
+    color: #ccc !important;
+}
+
+/* Table styles in dark mode */
+.dark-mode .info-table th {
+    color: #bb86fc !important;
+}
+
+.dark-mode .info-table td {
+    color: #ddd !important;
+    border-bottom-color: #333 !important;
+}
+
+/* Links in dark mode */
+.dark-mode a {
+    color: #8bb9fe !important;
+}
+
+.dark-mode .nav-links a {
+    color: #fff !important;
+}
+
+.dark-mode .nav-links a:hover {
+    background: rgba(255,255,255,0.15) !important;
+}
+
+/* Footer in dark mode */
+.dark-mode .footer {
+    background-color: #1a1a2e !important;
+    color: #ccc !important;
+}
+
+/* Cards in dark mode */
+.dark-mode .card h3 {
+    color: #bb86fc !important;
+}
+
+/* Gallery images in dark mode */
+.dark-mode .gallery img {
+    filter: brightness(0.9);
+    border: 2px solid #333 !important;
+}
+
+/* Interactive elements in dark mode */
+.dark-mode .interactive-btn,
+.dark-mode .team-btn {
+    background-color: #bb86fc !important;
+    color: #121212 !important;
+}
+
+.dark-mode .interactive-btn:hover,
+.dark-mode .team-btn:hover {
+    background-color: #9b66dc !important;
+}
+
+/* Form elements in dark mode (for the contact form) */
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+    background-color: #333 !important;
+    color: #fff !important;
+    border: 2px solid #555 !important;
+}
+
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+    color: #aaa !important;
+}
+
+.dark-mode label {
+    color: #ddd !important;
+}
+
+/* Health tip in dark mode */
+.dark-mode #healthTip {
+    background-color: #1e3a2a !important;
+    color: #a3d8b3 !important;
+    border: 1px solid #2a6b3a !important;
+}
+
+/* Sensor data display in dark mode */
+.dark-mode .sensor-display {
+    background-color: #1e2a3a !important;
+    border: 2px solid #bb86fc !important;
+}
+
+.dark-mode .sensor-display div[style*="background: white"] {
+    background-color: #2a2a2a !important;
+    color: #fff !important;
+}
+
+/* Team details in dark mode */
+.dark-mode .team-details {
+    background-color: #1e2a3a !important;
+    border-left: 4px solid #bb86fc !important;
+}
+
+.dark-mode .team-details h4 {
+    color: #bb86fc !important;
+}
+
+.dark-mode .team-details li {
+    color: #ddd !important;
+}
+
+/* Form messages in dark mode */
+.dark-mode .form-message[style*="background-color: #d4edda"] {
+    background-color: #1e3a2a !important;
+    color: #a3d8b3 !important;
+    border-color: #2a6b3a !important;
+}
+
+.dark-mode .form-message[style*="background-color: #f8d7da"] {
+    background-color: #3a1e2a !important;
+    color: #f8b7bd !important;
+    border-color: #6b2a3a !important;
+}
+
+/* Smooth transition for all elements when toggling dark mode */
+body, 
+.navbar, 
+.content, 
+.card, 
+.footer,
+.section-title,
+.info-table th,
+.info-table td,
+input,
+select,
+textarea,
+button {
+    transition: background-color 0.3s ease, 
+                color 0.3s ease, 
+                border-color 0.3s ease,
+                box-shadow 0.3s ease !important;
+}
+
+/* Theme toggle button styles (already created by JS, but adding extra styling) */
+#themeToggle {
+    transition: all 0.3s ease !important;
+}
+
+#themeToggle:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Dark mode theme toggle hover effect */
+.dark-mode #themeToggle {
+    background-color: rgba(255,255,255,0.2) !important;
+}
+
+.dark-mode #themeToggle:hover {
+    background-color: rgba(255,255,255,0.3) !important;
+}
